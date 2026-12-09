@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of Roon (with its trademark notice)
@@ -30,5 +32,6 @@ the notes of the version's GitHub Release.
 - Buttons "Find the Roon Core" (SOOD through Gladys), "Show the connection",
   "Forget the Roon authorization".
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-roon/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-roon/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-roon/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-roon/releases/tag/v0.1.1

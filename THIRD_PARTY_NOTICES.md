@@ -262,3 +262,5 @@ of the range of the output. No code ported; its extension id is not used.
    See the License for the specific language governing permissions and
    limitations under the License.
 ```
+
+Roon and its logo are trademarks of Roon Labs LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Roon Labs LLC.

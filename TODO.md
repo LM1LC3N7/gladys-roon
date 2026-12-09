@@ -133,3 +133,4 @@ to date at the end of every milestone.
   message of a failed acknowledgement as is; statuses and buttons are en/fr.
 - **No `poll_frequency`**: the Core pushes everything.
 - Container: read-only rootfs, `/data` for the tokens and the output id of each name, bridge network.
+- Logo (2026-12-09): official, Roon press kit linked from roon.app/en/press (Brand Assets/Roon/Roon_Logo.svg, no brand rules in the kit or the site); owner Roon Labs LLC read in roon.app/en/privacypolicy.

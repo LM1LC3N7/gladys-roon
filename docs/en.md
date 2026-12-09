@@ -106,3 +106,5 @@ output was clicked meanwhile (a mute clicked after it is never overtaken).
   shows it.
 - No playlists, library or radio browsing yet (see the TODO of the
   repository).
+
+Roon and its logo are trademarks of Roon Labs LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Roon Labs LLC.

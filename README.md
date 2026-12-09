@@ -29,3 +29,5 @@ npm run audit
 ```
 
 Licensed under the Apache License 2.0.
+
+Roon and its logo are trademarks of Roon Labs LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Roon Labs LLC.

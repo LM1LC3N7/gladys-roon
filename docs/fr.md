@@ -114,3 +114,5 @@ sourdine cliquée après elle n'est jamais doublée).
   l'affiche.
 - Pas encore de listes de lecture, de bibliothèque ni de radios à parcourir
   (voir le TODO du dépôt).
+
+Roon et son logo sont des marques de Roon Labs LLC. Cette intégration est non officielle, sans lien avec Roon Labs LLC ni approuvée par Roon Labs LLC.
